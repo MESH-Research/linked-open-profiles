@@ -35,14 +35,6 @@ import {
 import orcidIcon from './images/ORCID-iD_icon_unauth_vector.svg';
 
 /**
- * React hook that is used to mark the block wrapper element.
- * It provides all the necessary props like the class name.
- *
- * @see https://developer.wordpress.org/block-editor/reference-guides/packages/packages-block-editor/#useblockprops
- */
-import { useBlockProps } from '@wordpress/block-editor';
-
-/**
  * Lets webpack process CSS, SASS or SCSS files referenced in JavaScript files.
  * Those files can contain any CSS code that gets applied to the editor.
  *
@@ -116,7 +108,7 @@ function LinkedOpenProfiles( { attributes } ) {
 	}, [ orcidId, verifiedOrcidId, dataFetched, fetchData ] );
 
 	return (
-		<div { ...useBlockProps() }>
+		<div>
 			{ dontShowAnything ? (
 				<></>
 			) : (
